@@ -1,0 +1,51 @@
+{
+  "business": {
+    "name": "האטליז",
+    "hours": "א׳-ה׳ 07:00-18:00, ו׳ 07:00-14:00",
+    "address": "הכתובת שלכם כאן",
+    "delivery": false
+  },
+  "products": [
+    {
+      "id": "chicken",
+      "name": "עוף",
+      "options": [
+        {
+          "id": "skin",
+          "label": "עם עור או בלי?",
+          "choices": [
+            { "id": "with", "label": "עם עור" },
+            { "id": "without", "label": "בלי עור" }
+          ]
+        },
+        {
+          "id": "cut",
+          "label": "איך לחתוך?",
+          "choices": [
+            { "id": "whole", "label": "שלם" },
+            { "id": "cut", "label": "חתוך" },
+            { "id": "ground", "label": "טחון" }
+          ]
+        }
+      ],
+      "quantities": ["חצי קילו", "קילו", "2 קילו", "3 קילו"]
+    },
+    {
+      "id": "beef",
+      "name": "בקר",
+      "options": [
+        {
+          "id": "cut",
+          "label": "איזה נתח?",
+          "choices": [
+            { "id": "entrecote", "label": "אנטריקוט" },
+            { "id": "ground", "label": "בשר טחון" },
+            { "id": "stew", "label": "נתחים לתבשיל" },
+            { "id": "other", "label": "אחר" }
+          ]
+        }
+      ],
+      "quantities": ["חצי קילו", "קילו", "2 קילו"]
+    }
+  ]
+}
